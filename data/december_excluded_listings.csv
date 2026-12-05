@@ -1,0 +1,15 @@
+listing_id,property_type,price_egp,exclusion_reason
+129757237,Apartment,3200000,Unresolved extreme rental price
+129757218,Penthouse,18900000,Incorrectly categorized sale listing
+128396444,Apartment,58000000,Incorrectly categorized sale listing
+128393888,Duplex,16500000,Incorrectly categorized sale listing
+127582949,Apartment,145152000,Unresolved extreme rental price
+127310193,Duplex,15250000,Incorrectly categorized sale listing
+125971502,Apartment,7150000,Unresolved extreme rental price
+125634430,Apartment,3600000,Incorrectly categorized sale listing
+124854736,Apartment,9000000,Incorrectly categorized sale listing
+124594222,Apartment,11950000,Incorrectly categorized sale listing
+124044162,Apartment,10500000,Incorrectly categorized sale listing
+120137659,Apartment,150000,Non-residential commercial property
+118289822,Apartment,4700000,Incorrectly categorized sale listing
+113266580,Apartment,180000,Non-residential commercial property

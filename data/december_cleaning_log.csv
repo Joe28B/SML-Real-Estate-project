@@ -1,0 +1,3 @@
+Operation,Before,After,Removed
+Exclude out-of-scope and unresolved listings,5473,5459,14
+Strict duplicate removal,5459,5397,62
