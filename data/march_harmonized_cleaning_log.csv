@@ -1,0 +1,10 @@
+Step,Before,After,Removed
+Monthly residential rent,39713,19910,19803
+Common types and governorates,19910,19700,210
+Listing age 0–90 days,19700,19591,109
+"Valid rent, size and ID",19591,19591,0
+Sale-only title candidate,19591,19534,57
+Commercial-only title candidate,19534,19523,11
+Unresolved extreme rent; pending verification,19523,19496,27
+Repeated listing ID,19496,19496,0
+Probable redundant advertisements,19496,18604,892
